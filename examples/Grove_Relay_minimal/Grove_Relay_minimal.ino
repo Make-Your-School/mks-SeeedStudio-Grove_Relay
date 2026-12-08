@@ -1,5 +1,5 @@
-
-// Relay Control
+// minimal Beispiel um ein Relais mit zwei Tastern zu schalten.
+// für eine Anleitung schaue in die readme.md Datei.
 
 void setup()
 {
