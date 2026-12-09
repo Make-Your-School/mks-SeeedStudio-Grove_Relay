@@ -21,7 +21,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Relay_minimal.ino");
+    Serial.println("Relaiskarte-minimal.ino");
 
     // die Taster sind Eingänge, das Relais ein Ausgang
     pinMode(einTasterPin, INPUT);
