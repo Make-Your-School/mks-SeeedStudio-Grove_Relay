@@ -1,5 +1,6 @@
 // minimal Beispiel um ein Relais mit zwei Tastern zu schalten.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Relay
 
 // Pin, an dem der Taster zum Einschalten angeschlossen ist
 const int einTasterPin = 2;
